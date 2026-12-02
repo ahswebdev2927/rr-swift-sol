@@ -36,6 +36,7 @@ import { post35ClouderaDataAnalystOnlineOnJobSupport } from "./posts/post35-clou
 import { post36SapSuccessfactorsOnJobSupport } from "./posts/post36-sap-successfactors-on-job-support";
 import { post37SapUi5FioriOnJobSupport } from "./posts/post37-sap-ui5-fiori-on-job-support";
 import { post38EthicalHackingOnJobSupport } from "./posts/post38-ethical-hacking-on-job-support";
+import { post39AiMlOnJobSupport } from "./posts/post39-ai-ml-on-job-support";
 
 export interface BlogPost {
   id: string;
@@ -92,5 +93,6 @@ export const blogPosts: BlogPost[] = [
   post35ClouderaDataAnalystOnlineOnJobSupport,
   post36SapSuccessfactorsOnJobSupport,
   post37SapUi5FioriOnJobSupport,
-  post38EthicalHackingOnJobSupport
+  post38EthicalHackingOnJobSupport,
+  post39AiMlOnJobSupport
 ];
