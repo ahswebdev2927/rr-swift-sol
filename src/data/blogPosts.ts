@@ -37,6 +37,7 @@ import { post36SapSuccessfactorsOnJobSupport } from "./posts/post36-sap-successf
 import { post37SapUi5FioriOnJobSupport } from "./posts/post37-sap-ui5-fiori-on-job-support";
 import { post38EthicalHackingOnJobSupport } from "./posts/post38-ethical-hacking-on-job-support";
 import { post39AiMlOnJobSupport } from "./posts/post39-ai-ml-on-job-support";
+import { post40CloudComputingOnJobSupport } from "./posts/post40-cloud-computing-on-job-support";
 
 export interface BlogPost {
   id: string;
@@ -94,5 +95,6 @@ export const blogPosts: BlogPost[] = [
   post36SapSuccessfactorsOnJobSupport,
   post37SapUi5FioriOnJobSupport,
   post38EthicalHackingOnJobSupport,
-  post39AiMlOnJobSupport
+  post39AiMlOnJobSupport,
+  post40CloudComputingOnJobSupport
 ];
