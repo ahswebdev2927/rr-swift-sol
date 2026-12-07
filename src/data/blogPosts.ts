@@ -38,6 +38,7 @@ import { post37SapUi5FioriOnJobSupport } from "./posts/post37-sap-ui5-fiori-on-j
 import { post38EthicalHackingOnJobSupport } from "./posts/post38-ethical-hacking-on-job-support";
 import { post39AiMlOnJobSupport } from "./posts/post39-ai-ml-on-job-support";
 import { post40CloudComputingOnJobSupport } from "./posts/post40-cloud-computing-on-job-support";
+import { post41SapWmEwmOnJobSupport } from "./posts/post41-sap-wm-ewm-on-job-support";
 
 export interface BlogPost {
   id: string;
@@ -96,5 +97,6 @@ export const blogPosts: BlogPost[] = [
   post37SapUi5FioriOnJobSupport,
   post38EthicalHackingOnJobSupport,
   post39AiMlOnJobSupport,
-  post40CloudComputingOnJobSupport
+  post40CloudComputingOnJobSupport,
+  post41SapWmEwmOnJobSupport
 ];
