@@ -2,8 +2,8 @@ import { describe, it, expect } from "vitest";
 import { blogPosts } from "../data/blogPosts";
 
 describe("Blog Posts Data", () => {
-  it("should have exactly 41 blog posts", () => {
-    expect(blogPosts).toHaveLength(41);
+  it("should have exactly 42 blog posts", () => {
+    expect(blogPosts).toHaveLength(42);
   });
 
   it("should have valid fields for all blog posts", () => {
