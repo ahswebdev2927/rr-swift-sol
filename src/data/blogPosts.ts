@@ -41,6 +41,7 @@ import { post40CloudComputingOnJobSupport } from "./posts/post40-cloud-computing
 import { post41SapWmEwmOnJobSupport } from "./posts/post41-sap-wm-ewm-on-job-support";
 import { post42AgenticAiOnJobSupport } from "./posts/post42-agentic-ai-on-job-support";
 import { post43AbInitioOnJobSupport } from "./posts/post43-ab-initio-on-job-support";
+import { post44IosAndroidDeveloperOnJobSupport } from "./posts/post44-ios-android-developer-on-job-support";
 
 export interface BlogPost {
   id: string;
@@ -102,5 +103,6 @@ export const blogPosts: BlogPost[] = [
   post40CloudComputingOnJobSupport,
   post41SapWmEwmOnJobSupport,
   post42AgenticAiOnJobSupport,
-  post43AbInitioOnJobSupport
+  post43AbInitioOnJobSupport,
+  post44IosAndroidDeveloperOnJobSupport
 ];

@@ -31,7 +31,7 @@ const ContactPage = () => {
               </p>
             </div>
 
-            <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
               {OFFICES.map((office) => (
                 <article
                   key={office.id}
@@ -70,6 +70,17 @@ const ContactPage = () => {
                       <Mail className="w-4 h-4 text-primary flex-shrink-0" aria-hidden="true" />
                       {office.email}
                     </a>
+                  </div>
+
+                  <div className="mt-6 overflow-hidden rounded-xl border border-border aspect-[4/3] w-full">
+                    <iframe
+                      src={office.mapEmbedUrl}
+                      title={`${office.title} location map`}
+                      className="w-full h-full border-0"
+                      allowFullScreen
+                      loading="lazy"
+                      referrerPolicy="strict-origin-when-cross-origin"
+                    />
                   </div>
                 </article>
               ))}
