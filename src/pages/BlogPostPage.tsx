@@ -59,7 +59,7 @@ const BlogPostPage = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEO
-        title={`${post.title} | RR Swift Solutions`}
+        title={post.seoTitle ?? `${post.title} | RR Swift Solutions`}
         description={post.excerpt}
         canonical={`/blog/${post.slug}`}
         keywords={post.tags.join(", ")}
@@ -92,7 +92,7 @@ const BlogPostPage = () => {
               {Array.isArray(post.category) ? post.category.join(" & ") : post.category}
             </span>
             <h1 className="font-display text-3xl md:text-5xl font-bold tracking-tight text-foreground mt-4 mb-6 leading-tight">
-              {post.title}
+              {post.h1 ?? post.title}
             </h1>
 
             {/* Author and Date row */}

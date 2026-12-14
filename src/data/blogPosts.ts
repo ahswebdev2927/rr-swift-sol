@@ -42,11 +42,14 @@ import { post41SapWmEwmOnJobSupport } from "./posts/post41-sap-wm-ewm-on-job-sup
 import { post42AgenticAiOnJobSupport } from "./posts/post42-agentic-ai-on-job-support";
 import { post43AbInitioOnJobSupport } from "./posts/post43-ab-initio-on-job-support";
 import { post44IosAndroidDeveloperOnJobSupport } from "./posts/post44-ios-android-developer-on-job-support";
+import { post45SapCpiIntegrationDeveloperOnJobSupport } from "./posts/post45-sap-cpi-integration-developer-on-job-support";
 
 export interface BlogPost {
   id: string;
   slug: string;
   title: string;
+  seoTitle?: string;
+  h1?: string;
   excerpt: string;
   content?: string; // HTML or Markdown format
   category: "Job Support" | "Online Training" | "IT Consulting" | ("Job Support" | "Online Training" | "IT Consulting")[];
@@ -104,5 +107,6 @@ export const blogPosts: BlogPost[] = [
   post41SapWmEwmOnJobSupport,
   post42AgenticAiOnJobSupport,
   post43AbInitioOnJobSupport,
-  post44IosAndroidDeveloperOnJobSupport
+  post44IosAndroidDeveloperOnJobSupport,
+  post45SapCpiIntegrationDeveloperOnJobSupport
 ];
