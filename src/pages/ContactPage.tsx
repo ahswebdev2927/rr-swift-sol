@@ -10,7 +10,7 @@ const ContactPage = () => {
     <div className="min-h-screen bg-background">
       <SEO
         title="Contact RR Swift Solutions — Get Online Job Support Today"
-        description="Reach out to RR Swift Solutions in India (Hyderabad) or the USA (Frederick, MD) for Online Job Support, IT Training, Staffing, and Outsourcing. Call +91 9000964005 or email info@rrswiftsol.com."
+        description="Reach out to RR Swift Solutions in India (+91 9000964005) or the USA (+1 (240) 549-6191) for Online Job Support, IT Training, Staffing, and Outsourcing, or email info@rrswiftsol.com."
         canonical="/contact"
         keywords="contact RR Swift Solutions, call job support, email job support, AWS job support contact, Salesforce job support contact, Hyderabad job support phone number, USA Maryland IT support"
       />
