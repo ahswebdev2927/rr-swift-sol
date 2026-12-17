@@ -43,6 +43,7 @@ import { post42AgenticAiOnJobSupport } from "./posts/post42-agentic-ai-on-job-su
 import { post43AbInitioOnJobSupport } from "./posts/post43-ab-initio-on-job-support";
 import { post44IosAndroidDeveloperOnJobSupport } from "./posts/post44-ios-android-developer-on-job-support";
 import { post45SapCpiIntegrationDeveloperOnJobSupport } from "./posts/post45-sap-cpi-integration-developer-on-job-support";
+import { post46SailpointIamOnJobSupport } from "./posts/post46-sailpoint-iam-on-job-support";
 
 export interface BlogPost {
   id: string;
@@ -108,5 +109,6 @@ export const blogPosts: BlogPost[] = [
   post42AgenticAiOnJobSupport,
   post43AbInitioOnJobSupport,
   post44IosAndroidDeveloperOnJobSupport,
-  post45SapCpiIntegrationDeveloperOnJobSupport
+  post45SapCpiIntegrationDeveloperOnJobSupport,
+  post46SailpointIamOnJobSupport
 ];
