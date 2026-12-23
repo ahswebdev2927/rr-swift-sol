@@ -46,6 +46,7 @@ import { post45SapCpiIntegrationDeveloperOnJobSupport } from "./posts/post45-sap
 import { post46SailpointIamOnJobSupport } from "./posts/post46-sailpoint-iam-on-job-support";
 import { post47SapAbapS4hanaProgrammingOnJobSupport } from "./posts/post47-sap-abap-s4hana-programming-on-job-support";
 import { post48DataAnalystOnJobSupport } from "./posts/post48-data-analyst-on-job-support";
+import { post49AppiumOnJobSupport } from "./posts/post49-appium-on-job-support";
 
 export interface BlogPost {
   id: string;
@@ -114,5 +115,6 @@ export const blogPosts: BlogPost[] = [
   post45SapCpiIntegrationDeveloperOnJobSupport,
   post46SailpointIamOnJobSupport,
   post47SapAbapS4hanaProgrammingOnJobSupport,
-  post48DataAnalystOnJobSupport
+  post48DataAnalystOnJobSupport,
+  post49AppiumOnJobSupport
 ];
